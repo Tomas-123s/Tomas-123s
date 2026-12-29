@@ -2,14 +2,12 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1026,45:312E81,100:0EA5E9&text=TOMAS%20SAMY&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Exploring%20the%20Universe%20of%20Code&descAlignY=60&descSize=16&animation=fadeIn" alt="Tomas Samy — Exploring the Universe of Code" />
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1400&color=8BBAFF&center=true&vCenter=true&width=650&lines=IT+Student+%40+EELU;Aspiring+.NET+Backend+Developer;Problem+Solver;Learning+by+Building+Real+Projects" alt="Typing introduction" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1400&color=8BBAFF&center=true&vCenter=true&width=650&lines=IT+Student+%40+EELU;Aspiring+.NET+Backend+Developer;Problem+Solver;Learning+by+Building+Real+Projects" alt="Typing introduction" />
 
 <p>
   <img src="https://img.shields.io/badge/Focus-.NET%20Backend-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Backend" />
   <img src="https://img.shields.io/badge/Location-Egypt-2563EB?style=flat-square&logo=googlemaps&logoColor=white" alt="Egypt" />
-  <img src="https://img.shields.io/badge/ mindset-Learn%20%26%20Build-0EA5E9?style=flat-square" alt="Learning mindset" />
+  <img src="https://img.shields.io/badge/Mindset-Learn%20%26%20Build-0EA5E9?style=flat-square" alt="Learning mindset" />
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Tomas--123s-181717?style=for-the-badge&logo=github)](https://github.com/Tomas-123s)
@@ -40,11 +38,17 @@ Hey! I'm **Tomas Samy**, an IT student at the **Egyptian E-Learning University (
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=cs,cpp&theme=light" alt="C sharp and C plus plus" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,cpp&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp&theme=light" alt="C sharp and C plus plus" />
+</picture>
 
 **Backend & Database**
 
-<img src="https://skillicons.dev/icons?i=dotnet,visualstudio&theme=light" alt=".NET and Visual Studio" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dotnet,visualstudio&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=dotnet,visualstudio&theme=light" alt=".NET and Visual Studio" />
+</picture>
 <br/>
 <img src="https://img.shields.io/badge/ASP.NET%20Core%20Web%20API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core Web API" />
 <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ADO.NET" />
@@ -54,7 +58,10 @@ Hey! I'm **Tomas Samy**, an IT student at the **Egyptian E-Learning University (
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Git, GitHub and VS Code" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Git, GitHub and VS Code" />
+</picture>
 
 </div>
 
